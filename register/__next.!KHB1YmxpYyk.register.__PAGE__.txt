@@ -1,0 +1,43 @@
+2:"$Sreact.fragment"
+3:"/scanner-landing-preview/_next/static/chunks/0i384ui2v0c48.js"
+4:"/scanner-landing-preview/_next/static/chunks/35vn9i6oqlmbs.js"
+5:"/scanner-landing-preview/_next/static/chunks/1lnkc5qk74ldr.js"
+6:"/scanner-landing-preview/_next/static/chunks/0j7q-oooqbwwt.js"
+7:"/scanner-landing-preview/_next/static/chunks/159h31pd2aned.js"
+8:I[12222,["$3","$4","$5","$6","$7"],""]
+9:I[69496,["$3","$4","$5","$6","$7"],"ThemeToggle"]
+a:I[90873,["$3","$4","$5","$6"],"default"]
+b:I[72227,["$3","$4","$5","$6"],"default"]
+19:"ViewportBoundary"
+1a:I[29247,["$3","$4","$5","$6"],"$19"]
+1b:"MetadataBoundary"
+1c:I[29247,["$3","$4","$5","$6"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/scanner-landing-preview/_next/static/chunks/1m6e7ulz215kw.css","style"]
+11:X
+15:X
+15:C
+16:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L17","p":"$@18","v":null,"s":"$11"}}]]
+12:[["children",{"s":"register","h":96,"d":{"r":"$L13","p":"$@14","v":"$15","s":"$11"},"c":"$Q16"}]]
+1:[["children",{"s":"(public)","h":64,"d":{"r":["$","$2","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/scanner-landing-preview/_next/static/chunks/1m6e7ulz215kw.css","precedence":"next"}],["$","script","script-0",{"src":"/scanner-landing-preview/_next/static/chunks/159h31pd2aned.js","async":true}]],["$","div",null,{"className":"_5nSAPq_shell","children":[["$","a",null,{"className":"_5nSAPq_skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"_5nSAPq_header","children":["$","div",null,{"className":"_5nSAPq_header__inner","children":[["$","$L8",null,{"href":"/","className":"_5nSAPq_brand","children":[["$","span",null,{"className":"_5nSAPq_brand__tile","aria-hidden":"true","children":["$","svg",null,{"width":"16","height":"16","viewBox":"0 0 32 32","aria-hidden":"true","children":["$","path",null,{"d":"M16 6.5l7.5 3v6.2c0 4.6-3.2 7.9-7.5 9.8-4.3-1.9-7.5-5.2-7.5-9.8V9.5l7.5-3z","fill":"none","stroke":"#ffffff","strokeWidth":"2.4","strokeLinejoin":"round"}]}]}],["$","span",null,{"className":"_5nSAPq_brand__name","children":"Scanner"}]]}],["$","nav",null,{"className":"_5nSAPq_nav","aria-label":"Main","children":[["$","$L8",null,{"href":"/","className":"_5nSAPq_nav__link _5nSAPq_nav__link--active","aria-current":"page","children":"Home"}],["$","$L8",null,{"href":"/dashboard","className":"_5nSAPq_nav__link","children":"Dashboard"}],["$","$L8",null,{"href":"/dashboard","className":"_5nSAPq_nav__link","children":"Reports"}]]}],["$","div",null,{"className":"_5nSAPq_header__actions","children":[["$","$L9",null,{}],["$","$L8",null,{"href":"/register","className":"_5nSAPq_headerCta","children":[["$","svg",null,{"width":"12","height":"12","viewBox":"0 0 24 24","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M13 2 4.5 13.5H11L9.5 22 19 10h-6.5L13 2Z","fill":"currentColor"}]}],"Start Free Scan"]}]]}]]}]}],["$","main",null,{"id":"main","className":"_5nSAPq_main","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","main",null,{"className":"nf","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"The page you asked for does not exist or is not available to your account."}],["$","$L8",null,{"href":"/","className":"-HLdJq_button -HLdJq_button--primary","children":"Back to home"}]]}],[]]}]}],["$","footer",null,{"className":"_5nSAPq_footer","children":["$","div",null,{"className":"_5nSAPq_footer__inner","children":[["$","div",null,{"className":"_5nSAPq_footer__grid","children":[["$","div",null,{"className":"_5nSAPq_footer__brandBlock","children":[["$","$L8",null,{"href":"/","className":"_5nSAPq_footer__brand","children":[["$","span",null,{"className":"_5nSAPq_brand__tile","aria-hidden":"true","children":["$","svg",null,{"width":"16","height":"16","viewBox":"0 0 32 32","aria-hidden":"true","children":["$","path",null,{"d":"M16 6.5l7.5 3v6.2c0 4.6-3.2 7.9-7.5 9.8-4.3-1.9-7.5-5.2-7.5-9.8V9.5l7.5-3z","fill":"none","stroke":"#ffffff","strokeWidth":"2.4","strokeLinejoin":"round"}]}]}],["$","span",null,{"className":"_5nSAPq_brand__name","children":"Scanner"}]]}],["$","p",null,{"className":"_5nSAPq_footer__tagline","children":"Advanced, non-destructive AI security scanning. Identify critical loopholes — actionable findings with zero service disruption."}]]}],["$","nav",null,{"aria-label":"Product","children":[["$","h2",null,{"className":"_5nSAPq_footer__colTitle","children":"Product"}],["$","ul",null,{"className":"_5nSAPq_footer__list","children":[["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#how","children":"Intelligent Scanner Engine"}]}],["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#coverage","children":"Vulnerability Tracker"}]}],["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#trust","children":"DevOps CI/CD Integrations"}]}]]}]]}],["$","nav",null,{"aria-label":"Company","children":[["$","h2",null,{"className":"_5nSAPq_footer__colTitle","children":"Company"}],["$","ul",null,{"className":"_5nSAPq_footer__list","children":[["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#cta","children":"About the Platform"}]}],["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#trust","children":"Security Standards"}]}],["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#cta","children":"Contact Support"}]}]]}]]}],["$","nav",null,{"aria-label":"Legal","children":[["$","h2",null,{"className":"_5nSAPq_footer__colTitle","children":"Legal"}],["$","ul",null,{"className":"_5nSAPq_footer__list","children":["$Lc","$Ld","$Le"]}]]}]]}],"$Lf"]}]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4F6F4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0A0E14","media":"(prefers-color-scheme: dark)"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Create account | Scanner"}],["$","meta","1",{"name":"description","content":"Find your website's vulnerabilities with 100% safety and zero service disruption — AI, fully non-destructive."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$11"}},"a":"$@1f","u":"$@20","b":"-j22Gm-gHqwmswjW243wY"}
+21:"/scanner-landing-preview/_next/static/chunks/43sy8syj6c_wi.js"
+22:"/scanner-landing-preview/_next/static/chunks/3mwmfy_ul_-j_.js"
+23:I[3449,["$3","$4","$5","$6","$7","$21","$22"],"GuestOnly"]
+24:I[18408,["$3","$4","$5","$6","$7","$21","$22"],"RegisterPage"]
+25:I[29247,["$3","$4","$5","$6"],"OutletBoundary"]
+c:["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#","children":"Terms of Service"}]}]
+d:["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#","children":"Privacy Policy"}]}]
+e:["$","li",null,{"children":["$","a",null,{"className":"_5nSAPq_footer__link","href":"#","children":"Compliance & Certifications"}]}]
+f:["$","div",null,{"className":"_5nSAPq_footer__bar","children":[["$","span",null,{"children":"All rights reserved © 2026 Scanner Platform"}],["$","span",null,{"className":"_5nSAPq_footer__status","children":[["$","span",null,{"className":"_5nSAPq_footer__statusDot","aria-hidden":"true"}],"All systems operational"]}]]}]
+13:["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}]
+17:["$","$2","c",{"children":[["$","$1d",null,{"children":["$","$L23",null,{"children":["$","$L24",null,{}]}]}],[["$","script","script-0",{"src":"/scanner-landing-preview/_next/static/chunks/43sy8syj6c_wi.js","async":true}],["$","script","script-1",{"src":"/scanner-landing-preview/_next/static/chunks/3mwmfy_ul_-j_.js","async":true}]],["$","$L25",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]]}]
+20:true
+26:null
+11:300
+11:C
+1f:0
+14:"$undefined"
+1e:"$undefined"
+18:"$undefined"
+10:"$undefined"
