@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fscans\u002F[scanId]","\u002Fscans\u002F[scanId]\u002Fprogress","\u002Ftargets\u002F[targetId]\u002Fverify"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
