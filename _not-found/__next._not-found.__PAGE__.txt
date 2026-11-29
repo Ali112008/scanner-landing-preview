@@ -1,25 +1,25 @@
 2:"$Sreact.fragment"
-3:"/scanner-landing-preview/_next/static/chunks/0i384ui2v0c48.js"
-4:"/scanner-landing-preview/_next/static/chunks/2zar2jpry2r-f.js"
-5:"/scanner-landing-preview/_next/static/chunks/1lnkc5qk74ldr.js"
-6:"/scanner-landing-preview/_next/static/chunks/23zy2lgf9bmdq.js"
-7:I[90873,["$3","$4","$5","$6"],"default"]
-8:I[72227,["$3","$4","$5","$6"],"default"]
-d:"/scanner-landing-preview/_next/static/chunks/0crle-aaa0v8a.js"
-e:I[12222,["$3","$4","$5","$6","$d"],""]
-f:I[29247,["$3","$4","$5","$6"],"OutletBoundary"]
+3:"/scanner-landing-preview/_next/static/chunks/1adts_t0e53q_.js"
+4:"/scanner-landing-preview/_next/static/chunks/2e831wovdjey9.js"
+5:"/scanner-landing-preview/_next/static/chunks/3a969dprw3qn_.js"
+6:"/scanner-landing-preview/_next/static/chunks/2-oz-s1ly8s07.js"
+7:I[39756,["$3","$4","$5","$6"],"default"]
+8:I[37457,["$3","$4","$5","$6"],"default"]
+d:"/scanner-landing-preview/_next/static/chunks/3zt_16xndew4w.js"
+e:I[22016,["$3","$4","$5","$6","$d"],""]
+f:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
 10:"$Sreact.suspense"
 13:"ViewportBoundary"
-14:I[29247,["$3","$4","$5","$6"],"$13"]
+14:I[97367,["$3","$4","$5","$6"],"$13"]
 15:"MetadataBoundary"
-16:I[29247,["$3","$4","$5","$6"],"$15"]
-:HL["/scanner-landing-preview/_next/static/chunks/2343qt-36wv77.css","style"]
+16:I[97367,["$3","$4","$5","$6"],"$15"]
+:HL["/scanner-landing-preview/_next/static/chunks/3vl6fbvahmcai.css","style"]
 a:X
 a:C
 b:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"nf","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"The page you asked for does not exist or is not available to your account."}],["$","$Le",null,{"href":"/","className":"-HLdJq_button -HLdJq_button--primary","children":"Back to home"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/scanner-landing-preview/_next/static/chunks/2343qt-36wv77.css","precedence":"next"}],["$","script","script-0",{"src":"/scanner-landing-preview/_next/static/chunks/0crle-aaa0v8a.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$b"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"nf","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"The page you asked for does not exist or is not available to your account."}],["$","$Le",null,{"href":"/","className":"_ALt2W_button _ALt2W_button--primary","children":"Back to home"}]]}],[["$","link","0",{"rel":"stylesheet","href":"/scanner-landing-preview/_next/static/chunks/3vl6fbvahmcai.css","precedence":"next"}],["$","script","script-0",{"src":"/scanner-landing-preview/_next/static/chunks/3zt_16xndew4w.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$b"}}]]
 1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$b"},"c":"$Qc"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4F6F4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0A0E14","media":"(prefers-color-scheme: dark)"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Scanner"}],["$","meta","1",{"name":"description","content":"Find your website's vulnerabilities with 100% safety and zero service disruption — AI, fully non-destructive."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"gZuKVThmJpirzEK-he8_X"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#F4F6F4","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0A0E14","media":"(prefers-color-scheme: dark)"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Scanner"}],["$","meta","1",{"name":"description","content":"Find your website's vulnerabilities with 100% safety and zero service disruption — AI, fully non-destructive."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$b"}},"a":"$@18","u":"$@19","b":"Vqtbox4yEOnAs_CHLR_J8"}
 11:null
 19:true
 b:300
